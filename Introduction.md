@@ -1,6 +1,8 @@
 # Clever Title
 
-This repository will walk you through building a basic client side web application using redux to control global state and react for updating the dom based on that state. There will be a series of wiki docs that correspond to tagged repo commits that will explain our thinking step by step.
+This repository will walk you through building a basic client side web application using redux to control global state and react for updating the dom based on that state. There will be a series of wiki docs that correspond to tagged repo commits that will explain our thinking step by step.  
+
+---
 
 ## How to use this repo
 I suggest creating your own git repository where you write the application code as you go along. You can download this repository and compare the source to your own as needed. Everyone has their own style and convention so feel free to tweak things as you see fit. The importance of this tutorial lies in the general concepts that redux and react support and can be applied to other web frameworks.
